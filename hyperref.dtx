@@ -7471,6 +7471,7 @@
   \catcode`\%\active
   \catcode`\#\active
   \catcode`\_\active
+  \catcode`\-\active
   \catcode`\$\active
   \catcode`\&\active
   \gdef\hyper@normalise{^^A
@@ -7491,6 +7492,8 @@
     \let\_\textunderscore
     \catcode`\_\active
     \let_\textunderscore
+    \catcode`\-\active
+    \edef-{\string-}^^A
     \let~\hyper@tilde
     \let\~\hyper@tilde
     \let\textasciitilde\hyper@tilde

@@ -1,5 +1,8 @@
 Version 2026-11-12 v7.01u
 
+2026-12-01 Ulrike Fischer
+		* remove unneeded and unused patch for longtable
+
 2026-11-12 Matthew Bertucci
     * remove unnecessary check for \NR@gettitle in redefinition of \@caption
 

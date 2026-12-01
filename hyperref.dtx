@@ -607,7 +607,6 @@
       \def\hyper@nopatch@footnote{}
       \def\hyper@nopatch@sectioning{}
       \def\hyper@nopatch@toc{}
-      \def\hyper@nopatch@longtable{}
     }
  }
 %    \end{macrocode}
@@ -10701,53 +10700,8 @@
 %
 % \section{Package longtable support}
 %
-%    Sometimes the anchor of the longtable goes to the previous
-%    page. Thus the following patch separates the anchor setting
-%    and counter incrementation by hyperref's \verb|\refstepcounter|
-%    and the anchor setting is moved after \verb|\vskip\LTpre|.
-%
-%    Patch of \cmd{\LT@array}:
-%    replace \cmd{\refstepcounter} by the original
-%    \cmd{\H@refstepcounter} without anchor generation
-%    \begin{macrocode}
-\@ifpackageloaded{longtable}{%
-\@ifundefined{hyper@nopatch@longtable}{%
-  \begingroup
-    \def\y{\LT@array}%
-    \@ifundefined{scr@LT@array}{%
-      \@ifundefined{adl@LT@array}{}{\def\y{\adl@LT@array}}%
-    }{\def\y{\scr@LT@array}}%
-    \long\def\x\refstepcounter#1#2\@sharp#3#4\@nil{%
-      \expandafter\endgroup
-      \expandafter\def\y[##1]##2{%
-        \H@refstepcounter{#1}%
-        \hyper@makecurrent{table}%
-        \let\Hy@LT@currentHref\@currentHref
-        #2\@sharp#####4%
-      }%
-    }%
-  \expandafter\expandafter\expandafter\x\y[{#1}]{#2}\@nil
-%    \end{macrocode}
-%    Patch of \cmd{\LT@start}:
-%    add anchor before first line after \verb|\vskip\LTpre|
-%    \begin{macrocode}
-  \begingroup
-    \def\x#1\ifvoid\LT@foot#2\fi#3\@nil{%
-      \endgroup
-      \def\LT@start{%
-        #1%
-        \ifvoid\LT@foot#2\fi
-        \let\@currentHref\Hy@LT@currentHref
-        \Hy@raisedlink{%
-          \hyper@anchorstart{\@currentHref}\hyper@anchorend
-        }%
-        #3%
-      }%
-    }%
-  \expandafter\x\LT@start\@nil
- }{}
-}{}
-%    \end{macrocode}
+% changes 2026-12-01: The patch has been removed. This is
+% handled by longtable directly since more than two years.
 %
 % \section{Equations}\label{equations}
 % We want to  make the whole equation a target anchor.

@@ -1,4 +1,4 @@
-Version 2026-11-12 v7.01u
+Version 2026-12-01 v7.01u
 
 2026-12-01 Ulrike Fischer
 		* remove unneeded and unused patch for longtable

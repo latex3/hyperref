@@ -1,3 +1,8 @@
+[unreleased]
+
+2026-12-03 Matthew Bertucci
+    * Use Unicode characters in autoref names for some languages
+
 Version 2026-12-01 v7.01u
 
 2026-12-01 Ulrike Fischer

@@ -26,7 +26,7 @@ Included are:
 
 Also a ZIP file is provided that contains the files, already sorted
 in a TDS tree:
-  CTAN:http://mirrors.ctan.org/install/macros/latex/contrib/hyperref.tds.zip
+  CTAN:https://mirrors.ctan.org/install/macros/latex/contrib/hyperref.tds.zip
 
 "CTAN:" means one of the 'Comprehensive TeX Archive Network'
 nodes or one of its mirrors.  This is explained in
@@ -41,7 +41,7 @@ The easiest is to use the package manager of the TeX System.
 
 ### Installation with ZIP file in TDS format
 
-The ZIP file [hyperref.tds.zip](http://mirrors.ctan.org/install/macros/latex/contrib/hyperref.tds.zip)
+The ZIP file [hyperref.tds.zip](https://mirrors.ctan.org/install/macros/latex/contrib/hyperref.tds.zip)
 contains the files sorted in a TDS tree. Thus you can directly unpack the ZIP file
 inside a TDS tree. (See [CTAN:tds.zip](https://ctan.org/pkg/tds) for an explanation of TDS.)
 Example:

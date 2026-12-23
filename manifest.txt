@@ -6,10 +6,10 @@ hyperref.dtx
 hluatex.dtx
         luatex back end for hyperref.
 hyperref-linktarget.dtx
-        Module with commands to create targets         
+        Module with commands to create targets
 hyperref-patches.dtx
         outsourced older patches
-        
+
 hyperref.pdf, backref.pdf, nameref.pdf, hyperref-linktarget.pdf
         Source code documentation.
 

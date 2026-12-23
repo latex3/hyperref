@@ -1,13 +1,13 @@
 [files]
 extend-exclude=[
-  "experiments/*", 
+  "experiments/*",
   "support/*",
   "test/*",
   "*.lvt",
   "*.pvt",
   "*.tlg",
   "*.tpf",
-  "*.eps"  
+  "*.eps"
 ]
 
 [default.extend-words]

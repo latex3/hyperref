@@ -14,7 +14,7 @@
 % conditions of the LaTeX Project Public License, either version 1.3
 % of this license or (at your option) any later version.
 % The latest version of this license is in
-%   http://www.latex-project.org/lppl.txt
+%   https://www.latex-project.org/lppl.txt
 % and version 1.3 or later is part of all distributions of LaTeX
 % version 2005/12/01 or later.
 %
@@ -591,7 +591,7 @@
 %    \end{macrocode}
 %
 % \subsection{Disable patches}
-% 
+%
 % If new latex interfaces are used with \cs{DocumentMetadata} various patches are unneeded or do
 % harm, so we disable them.
 % Not handled yet: \cs{hyper@nopatch@amsmath@tag}, \cs{hyper@nopatch@mathenv}
@@ -1090,7 +1090,7 @@
 %    \end{macrocode}
 %    \end{macro}
 %    \end{macro}
-%    
+%
 % \begin{macro}{\hyper@natlinkstart}
 % \begin{macro}{\hyper@natlinkend}
 % \begin{macro}{\hyper@natlinkbreak}
@@ -7875,7 +7875,7 @@
 % \end{macro}
 
 % \subsection{Link box support for XeTeX and dvipdfmx}
-% 
+%
 %    \begin{macrocode}
 \newdimen\XeTeXLinkMargin
 \setlength{\XeTeXLinkMargin}{2pt}
@@ -7935,7 +7935,7 @@
   \bool_lazy_or:nnTF{\sys_if_engine_xetex_p:}{\str_if_eq_p:on{\c_sys_backend_str}{dvipdfmx}}
     {\Hy@setup@XeTeXLinkBox@dvipdfmx}
     {\Hy@setup@XeTeXLinkBox@default}}
-\ExplSyntaxOff  
+\ExplSyntaxOff
 %    \end{macrocode}
 %
 % \section{Underlying basic hypertext macros}\label{coremacros}
@@ -8870,7 +8870,7 @@
         \xdef\Fld@choices{\Fld@choices/DV(\Fld@default)}%
       \fi
       \ifx\Fld@value\relax
-      \else        
+      \else
         \xdef\Fld@choices{\Fld@choices/V(\Fld@value)}%
       \fi
     \fi
@@ -9582,7 +9582,7 @@
 % to a document without having to remove .aux and .toc files
 % (this section is by David Carlisle)
 % All the code is delayed to |\begin{document}|
-% change 2026-02-22: removed code for different |\newlabel| definitions. 
+% change 2026-02-22: removed code for different |\newlabel| definitions.
 % \section{Title strings}
 %
 %    If options |pdftitle| and |pdfauthor| are not used,
@@ -10304,9 +10304,9 @@
   \fi
 }
 %    \end{macrocode}
-% change 2026-02-22: removed definitions provided for format before 
+% change 2026-02-22: removed definitions provided for format before
 % 2024-11-01
-% 
+%
 % Thanks to Greta Meyer (gbd@pop.cwru.edu) for making me realize
 % that enumeration starts at 0 for every list! But |\item|
 % occurs inside |\trivlist|, so check if its a real |\item| before
@@ -10477,7 +10477,7 @@
 %
 %    The ``french'' package defines counter \cmd{\thechapter}
 %    by \cmd{\newcounter{chapter}}, if \cmd{\@ifundefined{chapter}}.
-%    
+%
 %    change  2026-06-17: set the target prefix, issue gh/424
 %    \begin{macrocode}
 \begingroup\expandafter\expandafter\expandafter\endgroup
@@ -10505,7 +10505,7 @@
   }%
   \def\appendix{%
     \@ifundefined{chapter}{%
-      \gdef\theHsection{\Hy@AlphNoErr{section}}%      
+      \gdef\theHsection{\Hy@AlphNoErr{section}}%
     }{%
       \gdef\theHchapter{\Hy@AlphNoErr{chapter}}%
     }%
@@ -11432,9 +11432,9 @@
 % that's a powerful, important package.
 % Patrick Daly (\Email{daly@linmpi.mpg.de}) has
 % provided hooks for us, so all we need to do is activate them.
-% 
-% Change 2026-02-06: use a generic hook to allow the tagging code to 
-% add its code without patching hyperref. 
+%
+% Change 2026-02-06: use a generic hook to allow the tagging code to
+% add its code without patching hyperref.
 %    \begin{macrocode}
 \AddToHookWithArguments{cmd/hyper@natlinkstart/before}
   {%
@@ -11445,7 +11445,7 @@
 %    \begin{macrocode}
       \hyper@linkstart{cite}{cite.#1}%
       \def\hyper@nat@current{#1}%
-  } 
+  }
 %    \end{macrocode}
 %
 %    \begin{macrocode}
@@ -11555,7 +11555,7 @@
        \hyper@linkstart{cite}{cite.#1\@extra@b@citeb}%
      }
    \AddToHookWithArguments{bibcite/after}{\hyper@linkend}
- }  
+ }
 %    \end{macrocode}
 %
 %    \begin{macrocode}
@@ -11877,7 +11877,7 @@
 %    \end{macrocode}
 %
 % Change 2026-02-06: Add support for \cs{DocumentMetadata}. We externalize the command
-% to allow booksmark to be set without explicit toc-entry.% 
+% to allow booksmark to be set without explicit toc-entry.%
 %    \begin{macrocode}
 \def\Hy@addcontentsline@addbookmark#1#2#3%#1 toc type, #2 level, #3 content
   {%
@@ -11939,16 +11939,16 @@
    \RenewCommandCopy\addcontentslinebookmark\Hy@addcontentsline@addbookmark
      \renewcommand\addcontentslinebookmarkOff
       {%
-       \ifHy@bookmarks 
+       \ifHy@bookmarks
         \let\addcontentslinebookmarkReset\Hy@bookmarkstrue
-       \else 
+       \else
          \let\addcontentslinebookmarkReset\relax
-       \fi  
+       \fi
        \Hy@bookmarksfalse
-      } 
- }  
+      }
+ }
 %    \end{macrocode}
-% If \cs{DocumentMetadata} is not used, we must redefine \cs{addcontentsline} as in the 
+% If \cs{DocumentMetadata} is not used, we must redefine \cs{addcontentsline} as in the
 % latex-lab code to ensure that the target is written:
 %    \begin{macrocode}
 \@ifundefined{hyper@nopatch@toc}{%
@@ -11958,7 +11958,7 @@
     }}}{}
 %    \end{macrocode}
 %
-% Then this addition works also if \cs{DocumentMetadata} is used. 
+% Then this addition works also if \cs{DocumentMetadata} is used.
 %    \begin{macrocode}
 \AddToHookWithArguments{cmd/addcontentsline/before}[hyp]
   {%
@@ -11966,7 +11966,7 @@
       {#1}
       {#2}
       {#3}%
-  }   
+  }
 %    \end{macrocode}
 %
 %    \begin{macro}{\contentsline}
@@ -12026,7 +12026,7 @@
 %    \end{macro}
 %
 % If \cs{DocumentMetadata} is used we make use of the \cs{contentsline}-hooks to add links:
-% 
+%
 %    \begin{macrocode}
 \ExplSyntaxOn
 \IfDocumentMetadataT
@@ -12095,7 +12095,7 @@
                  {\hyper@linkend} %all
              } % none
            }
-       }  
+       }
 %    \end{macrocode}
 % Until the latex-lab file is cleaned up, we need to remove the hook code
 %    \begin{macrocode}
@@ -19356,7 +19356,7 @@
 % We do the \emph{same} for |\@ssect|, giving anchors to
 % unnumbered sections. This allows things like bibliographies
 % to get bookmarks when used with a manual |\addcontentsline|
-% 
+%
 % change 2026-02-22: Use \cs{MakeLinkTarget}
 %    \begin{macrocode}
 \def\phantomsection{\MakeLinkTarget[section]{}}

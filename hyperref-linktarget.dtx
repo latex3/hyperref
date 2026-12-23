@@ -9,7 +9,7 @@
 % license or (at your option) any later version.  The latest version
 % of this license is in the file
 %
-%    http://www.latex-project.org/lppl.txt
+%    https://www.latex-project.org/lppl.txt
 %
 % This file is part of the "Hyperref bundle" (The Work in LPPL)
 % and all files in that bundle must be distributed together.
@@ -87,8 +87,8 @@
 % next \cs{label}.
 % A target name must be unique across a document. It is up to the users and package
 % authors to ensure this by following the advice given below.
-% 
-% Targets are not created if \cs{ifmeasuring@} is true. 
+%
+% Targets are not created if \cs{ifmeasuring@} is true.
 %
 % \begin{doccomment}
 % A global \cs{@currentHref} means that the target name and
@@ -182,11 +182,11 @@
 % a nicer looking target name. Care should be taken not to clash
 % with existing counter names and names for \cs{autoref}
 % should be adjusted if needed.
-% 
+%
 % The default prefix can be changed with the key \texttt{target-prefix}
 % of \cs{hypersetup} which take as value two brace groups: the counter name and the
 % new prefix. So e.g. to change the prefix of a chapter to \texttt{appendix} you can
-% use 
+% use
 % \begin{verbatim}
 % \hypersetup{target-prefix= {chapter}{appendix}}
 % \end{verbatim}
@@ -213,8 +213,8 @@
 %
 %  The \pkg{hyperref} command \cs{phantomsection} is now defined as
 % \texttt{\cs{MakeLinkTarget}[section]\{\}}.
-% 
-% The default prefix can be changed by changing the prefix of the 
+%
+% The default prefix can be changed by changing the prefix of the
 % virtual counter \texttt{anon}:
 % \begin{verbatim}
 % \hypersetup{target-prefix= {anon}{prefix}}
@@ -301,7 +301,7 @@
 % \end{syntax}
 % \end{function}
 %
-% Targets are not created if \cs{ifmeasuring@} is true. With 
+% Targets are not created if \cs{ifmeasuring@} is true. With
 % these commands it is also possible to switch on and off locally the creation of a target with
 % \cs{MakeLinkTarget}.
 % The switches are also honored by \cs{refstepcounter}\footnote{currently
@@ -422,7 +422,7 @@
 % TODO: The code to save/restore the space factor should
 % be replaced by kernel methods.
 % change 2024-11-06: add a kern, see thm-anchor test.
-% change 2026-02-22: use the hyp/raisedlink socket for varwidth support. 
+% change 2026-02-22: use the hyp/raisedlink socket for varwidth support.
 %    \begin{macrocode}
 \cs_new_protected:Npn \@@_target_raise:n #1
  {
@@ -444,7 +444,7 @@
           }
         }
       }
-     \kern0pt 
+     \kern0pt
      \Hy@RestoreSpaceFactor
     }
  }
@@ -491,8 +491,8 @@
 %    \begin{macrocode}
 \RenewDocumentCommand\MakeLinkTarget {s O{} m}
   {
-    \bool_lazy_and:nnT 
-      { \l_@@_target_create_bool } 
+    \bool_lazy_and:nnT
+      { \l_@@_target_create_bool }
       { ! \legacy_if_p:n { measuring@ } }
       {
         \group_begin:
@@ -574,7 +574,7 @@
         don't~exist.~No~target~created.}{}
       }
       {
-        \tl_gset:Ne \@currentHref 
+        \tl_gset:Ne \@currentHref
          {
            \tl_if_blank:nTF{#1}
              {\cs_if_exist_use:cF {@@_target_#2_prefix:}{#2}}
@@ -603,8 +603,8 @@
     {
       \cs_new:cpn { @@_target_#1_prefix: }{#1}
       \cs_set:cpn
-    } 
-    { @@_target_#1_prefix: }{#2} 
+    }
+    { @@_target_#1_prefix: }{#2}
  }
 \define@key{Hyp}{target-prefix}
  {
@@ -612,7 +612,7 @@
  }
 \keys_define:nn{hyp}
  { target-prefix .code:n = \@@_target_set_prefix:nn #1 }
- 
+
 %    \end{macrocode}
 % \begin{macro}{\NextLinkTarget}
 %  we rely on the internal hook to set the next target name:
